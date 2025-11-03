@@ -1,0 +1,28 @@
+# Configuration for Data Product Builder
+agents:
+  analysis:
+    enabled: true
+    model_type: "rule_based"  # or "llm_based"
+    
+  developer:
+    enabled: true
+    output_format: "csv"  # csv, parquet, json
+    
+  testing:
+    enabled: true
+    test_coverage: 0.8
+    
+  verification:
+    enabled: true
+    strict_mode: false
+
+data:
+  input_path: "./data/input"
+  output_path: "./data/output"
+  supported_formats: ["csv", "xlsx", "json", "parquet"]
+
+logging:
+  level: "INFO"
+  file: "./logs/data_product_builder.log"
+
+
